@@ -1,0 +1,127 @@
+[
+    {
+        "id": "6952bf696a296",
+        "activite_id": "5",
+        "activite_titre": "Cin\u00e9math\u00e8que de Tanger",
+        "nom": "rty",
+        "prenom": "tyu",
+        "email": "xsrsalah@gmail.com",
+        "telephone": "12345678r",
+        "date_inscription": "2025-12-29 18:50:33",
+        "statut": "Confirm\u00e9e"
+    },
+    {
+        "id": "6952c08e15cf7",
+        "activite_id": "3",
+        "activite_titre": "Dar Niaba",
+        "nom": "rtyi",
+        "prenom": "tyu",
+        "email": "xsrsalah@gmail.com",
+        "telephone": "12345678r",
+        "date_inscription": "2025-12-29 18:55:26",
+        "statut": "Confirm\u00e9e"
+    },
+    {
+        "id": "6952c0a42ad2b",
+        "activite_id": "3",
+        "activite_titre": "Dar Niaba",
+        "nom": "rtyi",
+        "prenom": "tyt",
+        "email": "xsrsalah@gmail.com",
+        "telephone": "12345678r",
+        "date_inscription": "2025-12-29 18:55:48",
+        "statut": "Refus\u00e9e"
+    },
+    {
+        "id": "6952c4836a70a",
+        "activite_id": "2",
+        "activite_titre": "Villa Harris",
+        "nom": "rtyi",
+        "prenom": "tyu",
+        "email": "xsrsalah@gmail.com",
+        "telephone": "12345678r",
+        "date_inscription": "2025-12-29 19:12:19",
+        "statut": "Confirm\u00e9e"
+    },
+    {
+        "id": "6953a1ca86699",
+        "activite_id": "1",
+        "activite_titre": "Kasbah Museum",
+        "nom": "Rhandour",
+        "prenom": "Rhandour",
+        "email": "xsrsalah@gmail.com",
+        "telephone": "12345678r",
+        "date_inscription": "2025-12-30 10:56:26",
+        "statut": "Refus\u00e9e"
+    },
+    {
+        "id": "6953a22987ffb",
+        "activite_id": "2",
+        "activite_titre": "Villa Harris",
+        "nom": "Rhandour",
+        "prenom": "Rhandour",
+        "email": "xsrsalah@gmail.com",
+        "telephone": "12345678r",
+        "date_inscription": "2025-12-30 10:58:01",
+        "statut": "Refus\u00e9e"
+    },
+    {
+        "id": "6953a80004106",
+        "activite_id": "5",
+        "activite_titre": "Cin\u00e9math\u00e8que de Tanger",
+        "nom": "Rhandour",
+        "prenom": "Rhandour",
+        "email": "xsrsalah@gmail.com",
+        "telephone": "12345678r",
+        "date_inscription": "2025-12-30 11:22:56",
+        "statut": "Confirm\u00e9e"
+    },
+    {
+        "id": "6953eb261a201",
+        "activite_id": "PACK",
+        "activite_titre": "Pack : Pack \u00c9tudiant",
+        "nom": "Rhandour",
+        "prenom": "Rhandour",
+        "email": "xsrsalah@gmail.com",
+        "telephone": "12345678r",
+        "paiement_en_ligne": "Non",
+        "date_inscription": "2025-12-30 16:09:26",
+        "statut": "En attente"
+    },
+    {
+        "id": "6954f06b0c155",
+        "activite_id": "9",
+        "activite_titre": "Pi\u00e8ce de Th\u00e9\u00e2tre Cervantes",
+        "nom": "swilh",
+        "prenom": "rhandour",
+        "email": "salah@gmail.com",
+        "telephone": "0777495082",
+        "paiement_en_ligne": "Non",
+        "date_inscription": "2025-12-31 10:44:11",
+        "statut": "En attente"
+    },
+    {
+        "id": "6954f244c9371",
+        "activite_id": "PACK",
+        "activite_titre": "Pack : Pack \u00c9tudiant",
+        "nom": "swilh",
+        "prenom": "rhandour",
+        "email": "salah@gmail.com",
+        "telephone": "0777495082",
+        "paiement_en_ligne": "Non",
+        "date_inscription": "2025-12-31 10:52:04",
+        "statut": "Confirm\u00e9e"
+    },
+    {
+        "id": "6954f31c04605",
+        "activite_id": "PACK",
+        "activite_titre": "Pack : Pack \u00c9tudiant",
+        "nom": "swilh",
+        "prenom": "rhandour",
+        "email": "salah@gmail.com",
+        "telephone": "",
+        "paiement_en_ligne": "Non",
+        "date_inscription": "2025-12-31 10:55:40",
+        "statut": "Confirm\u00e9e"
+    }
+]
